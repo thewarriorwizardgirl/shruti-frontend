@@ -35,10 +35,6 @@ export default function SummerCampPage() {
 
   return (
     <article className="editorial-page">
-      <header className="editorial-intro">
-        <p className="eyebrow">Glimpses of the previous summer camps</p>
-      </header>
-
       <div className="editorial-content">
         {error && <p className="gallery-status error" role="alert">{error}</p>}
         {summerCampImageSections.map((section) => {

@@ -13,10 +13,8 @@ This file is the content inventory for the current website. Page components and 
 
 ### Summer Camp (`#summer-camp`)
 
-- Intro: Glimpses of previous summer camps, with workshops, activities, and student showcases.
-- Workshop Videos & Live Highlights: glass painting, movement lab, mango festival, sunflower craft, collaborative murals, games, and student song performance.
-- Hands-On Workshop Photography: color palette and play, leaf printing, scratch art, student showcase, camp finale, and creative troupe.
-- The two galleries render as horizontal filmstrips.
+- Glimpses of the Previous Summer Camps: workshops, activities, and student showcases, including glass painting, movement lab, mango festival, sunflower craft, collaborative murals, games, and student song performance.
+- The gallery renders as a horizontal filmstrip.
 
 ### Artwork (`#artwork`)
 

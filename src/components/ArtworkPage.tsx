@@ -44,9 +44,6 @@ export default function ArtworkPage() {
     <div className="artwork-page">
       <section className="artwork-layout">
         <div className="artwork-gallery">
-          <header className="artwork-heading">
-            <p className="eyebrow">Made by hand, made with heart</p>
-          </header>
           <div className="artwork-grid">
             {artworkCollections.map((collection) => (
               <button
@@ -71,7 +68,6 @@ export default function ArtworkPage() {
           </div>
         </div>
         <aside className="artwork-note">
-          <p className="eyebrow">The joy is in the making</p>
           <blockquote>
             Art takes many forms—sometimes it’s <b>oil on canvas</b>, sometimes{" "}
             <b>vector curves on a screen</b>, and other times{" "}

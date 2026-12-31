@@ -36,10 +36,6 @@ export default function TraditionalArtsPage() {
 
   return (
     <article className="editorial-page">
-      <header className="editorial-intro">
-        <p className="eyebrow">Traditional & Festive Arts</p>
-      </header>
-
       <div className="editorial-content">
         {error && <p className="gallery-status error" role="alert">{error}</p>}
         {traditionalArtCollections.map((collection) => {
@@ -69,18 +65,6 @@ export default function TraditionalArtsPage() {
           <p className="gallery-status" role="status">No traditional art is published yet.</p>
         )}
       </div>
-
-      <aside className="editorial-cta">
-        <p className="eyebrow">Let’s collaborate</p>
-        <h2>Ready to bring your creative ideas to life?</h2>
-        <p>
-          Whether you’re interested in custom canvas art, summer camps,
-          school project coaching, or wedding mehandi—I’d love to connect.
-        </p>
-        <a className="home-link" href="#say-hello">
-          Get in touch <span aria-hidden="true">↗</span>
-        </a>
-      </aside>
     </article>
   );
 }
