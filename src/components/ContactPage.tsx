@@ -1,4 +1,8 @@
 export default function ContactPage() {
+  const whatsappUrl = `https://wa.me/919599755840?text=${encodeURIComponent(
+    "Hi Shruti, I found your website and would love to know more about your artwork and services.",
+  )}`;
+
   return (
     <article className="contact-page">
       <section className="contact-page-copy" aria-labelledby="contact-title">
@@ -11,7 +15,7 @@ export default function ContactPage() {
         <div className="contact-options">
           <a
             className="contact-option"
-            href="https://wa.me/919599755840"
+            href={whatsappUrl}
             target="_blank"
             rel="noreferrer"
           >

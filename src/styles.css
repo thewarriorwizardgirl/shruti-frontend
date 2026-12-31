@@ -28,11 +28,19 @@ a {
 }
 
 .site-shell {
+  --utility-right: max(5vw, calc((100vw - var(--content-width)) / 2));
+  --color-theme: var(--color-charcoal);
+
   position: relative;
   min-height: 100vh;
   overflow-x: clip;
   background: var(--color-paper);
   border: 6px solid #fff;
+}
+
+.site-shell.theme-plum {
+  --color-charcoal: var(--color-plum);
+  --color-theme: var(--color-plum);
 }
 
 #main-content {
@@ -61,7 +69,7 @@ a {
   position: absolute;
   z-index: 2;
   top: 34px;
-  right: max(5vw, calc((100vw - var(--content-width)) / 2));
+  right: var(--utility-right);
   display: grid;
   width: 46px;
   height: 46px;
@@ -73,6 +81,43 @@ a {
     color 180ms ease,
     background-color 180ms ease,
     transform 180ms ease;
+}
+
+.theme-switcher {
+  position: absolute;
+  z-index: 2;
+  top: 34px;
+  right: calc(var(--utility-right) + 58px);
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  padding: 0;
+  color: var(--color-charcoal);
+  background: var(--color-paper);
+  border: 1px solid color-mix(in srgb, var(--color-charcoal) 24%, transparent);
+  border-radius: 50%;
+  cursor: pointer;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.theme-switcher:hover {
+  color: var(--color-paper);
+  background: var(--color-charcoal);
+  transform: translateY(-2px);
+}
+
+.theme-switcher:focus-visible {
+  outline: 2px solid var(--color-rust);
+  outline-offset: 3px;
+}
+
+.theme-switcher-icon {
+  width: 20px;
+  height: 20px;
 }
 
 .instagram-link:hover {
@@ -116,7 +161,7 @@ a {
 
 .home-copy h1 {
   margin: 28px 0 22px;
-  color: var(--color-forest);
+  color: var(--color-theme);
   font-family: "Sacramento", cursive;
   font-size: clamp(4.8rem, 9vw, 9.1rem);
   font-weight: 400;
@@ -203,7 +248,7 @@ a {
   gap: 0;
   padding: 14px 0;
   background: #f1f2ed;
-  border: 1px solid rgb(41 43 42 / 12%);
+  border: 1px solid color-mix(in srgb, var(--color-charcoal) 12%, transparent);
   border-right: 0;
   border-bottom: 0;
   border-left: 0;
@@ -401,7 +446,7 @@ a {
 .contact-page-copy h1 {
   max-width: 850px;
   margin: 18px 0 20px;
-  color: var(--color-forest);
+  color: var(--color-theme);
   font-size: clamp(1.4rem, 3.15vw, 3rem);
   font-weight: 600;
   letter-spacing: -0.065em;
@@ -429,7 +474,7 @@ a {
 
 .image-collection-heading h2 {
   margin: 0;
-  color: var(--color-forest);
+  color: var(--color-theme);
   font-size: clamp(1.55rem, 3vw, 2.5rem);
   font-weight: 500;
   letter-spacing: -0.04em;
@@ -458,7 +503,7 @@ a {
   gap: 14px;
   overflow-x: auto;
   padding: 24px 16px;
-  background-color: var(--color-charcoal);
+  background-color: var(--color-image-screen);
   background-image:
     radial-gradient(circle, var(--color-paper) 0 4px, transparent 4.5px),
     radial-gradient(circle, var(--color-paper) 0 4px, transparent 4.5px);
@@ -557,7 +602,7 @@ a {
   aspect-ratio: 4 / 3;
   place-items: center;
   color: var(--color-paper);
-  background: var(--color-charcoal);
+  background: var(--color-image-screen);
   font-size: 2rem;
 }
 
@@ -612,7 +657,7 @@ a {
 
 .lightbox-details h2 {
   margin: 0;
-  color: var(--color-forest);
+  color: var(--color-theme);
   font-family: Georgia, serif;
   font-size: clamp(1.5rem, 3vw, 2.8rem);
   font-weight: 500;
@@ -1030,6 +1075,13 @@ a {
   .instagram-link {
     top: 20px;
     right: 20px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .theme-switcher {
+    top: 20px;
+    right: 78px;
     width: 40px;
     height: 40px;
   }
